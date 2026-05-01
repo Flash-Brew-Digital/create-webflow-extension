@@ -52,7 +52,7 @@
     "oxlint": "^1.36.0",
     "oxlint-tsgolint": "^0.11.4",
     "tsup": "^8.5.1",
-    "typescript": "^5.9.3",
+    "typescript": "^6.0.3",
     "ultracite": "7.2.1",
     "vitest": "^4.0.16"
   },
